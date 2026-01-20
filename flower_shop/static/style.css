@@ -1,0 +1,459 @@
+/* ===== ОБЩЕЕ ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e3f2fd; /* нежно-голубой фон */
+    color: #0d47a1;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===== НАВИГАЦИЯ ===== */
+nav {
+    background-color: #bbdefb;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 15px;
+    font-weight: bold;
+    color: #0d47a1;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #1565c0;
+}
+
+/* ===== HERO / ГЛАВНЫЙ БЛОК ===== */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.hero-img {
+    width: 320px;
+    max-width: 90%;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* ===== КНОПКИ ===== */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #1976d2;
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: #0d47a1;
+}
+
+/* ===== ПРЕИМУЩЕСТВА ===== */
+.advantages {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.advantages h2 {
+    margin-bottom: 30px;
+}
+
+.adv-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.adv-card {
+    background-color: #e3f2fd;
+    padding: 20px;
+    width: 220px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.adv-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.adv-card img {
+    width: 120px;
+    margin: 10px auto;
+    display: block;
+    border-radius: 10px;
+}
+
+/* ===== ПРИЗЫВ К ДЕЙСТВИЮ ===== */
+.call-to-action {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.call-to-action h2 {
+    margin-bottom: 15px;
+}
+
+.call-to-action p {
+    margin-bottom: 25px;
+}
+
+/* ===== ФУТЕР ===== */
+footer {
+    background-color: #bbdefb;
+    text-align: center;
+    padding: 20px;
+    color: #0d47a1;
+    font-size: 14px;
+}
+
+/* ===== ВСЕ КАРТИНКИ ===== */
+img {
+    display: block;
+    margin: 10px auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* ================== СТРАНИЦА О НАС ================== */
+.about-hero {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #b3e5fc;
+    border-bottom: 2px solid #0288d1;
+}
+
+.about-hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: #01579b;
+}
+
+.about-hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #0277bd;
+}
+
+.about-img {
+    width: 400px;
+    max-width: 90%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    margin-top: 20px;
+}
+
+/* ================== СТРАНИЦА МАГАЗИНА (SHOP) ================== */
+.shop-title {
+    text-align: center;
+    margin: 40px 0 20px 0;
+    font-size: 36px;
+    color: #0d47a1;
+}
+
+.shop-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 0 20px 50px 20px;
+}
+
+.shop-card {
+    background-color: #e3f2fd;
+    border-radius: 12px;
+    padding: 15px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.shop-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.shop-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.shop-card h3 {
+    margin: 10px 0 5px 0;
+}
+
+.shop-desc {
+    font-size: 14px;
+    color: #0d47a1;
+    margin-bottom: 8px;
+}
+
+.shop-price {
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.shop-card .btn {
+    display: inline-block;
+    padding: 8px 18px;
+    background-color: #1976d2;
+    color: white;
+    border-radius: 6px;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.shop-card .btn:hover {
+    background-color: #0d47a1;
+}
+
+/* ================== СТРАНИЦА КОНТАКТЫ ================== */
+.contact-info, .contact-map, .contact-message {
+    background-color: #b3e5fc;
+    padding: 30px 20px;
+    margin: 20px auto;
+    border-radius: 12px;
+    max-width: 800px;
+    text-align: center;
+}
+
+.contact-info h2, .contact-map h2, .contact-message h2 {
+    color: #01579b;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    font-size: 16px;
+    color: #0277bd;
+    margin: 5px 0;
+}
+
+.contact-info a {
+    color: #1976d2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-info a:hover {
+    color: #0d47a1;
+}
+
+.contact-img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.contact-message input, .contact-message textarea {
+    width: 90%;
+    max-width: 400px;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #0288d1;
+}
+
+.contact-message button {
+    padding: 10px 25px;
+    background-color: #1976d2;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.contact-message button:hover {
+    background-color: #0d47a1;
+}
+/* ===== ФОРМА ВХОДА И РЕГИСТРАЦИИ ===== */
+.form-hero {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #b3e5fc;
+    border-bottom: 2px solid #0288d1;
+}
+
+.form-hero h1 {
+    font-size: 38px;
+    color: #01579b;
+    margin-bottom: 10px;
+}
+
+.form-hero p {
+    font-size: 16px;
+    color: #0277bd;
+    margin-bottom: 0;
+}
+
+.form-container {
+    background-color: #e3f2fd;
+    max-width: 400px;
+    margin: 30px auto 50px auto;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.form-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-container input {
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #0288d1;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.form-container input:focus {
+    border-color: #0d47a1;
+    box-shadow: 0 0 8px rgba(0, 71, 161, 0.3);
+    outline: none;
+}
+
+.form-container button {
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.form-container button:hover {
+    background-color: #0d47a1;
+}
+
+.form-footer {
+    text-align: center;
+    font-size: 14px;
+    color: #0d47a1;
+    margin-top: 10px;
+}
+
+.form-footer a {
+    color: #1565c0;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.form-footer a:hover {
+    color: #0d47a1;
+}
+/* ===== ФОРМА ВХОДА И РЕГИСТРАЦИИ ===== */
+.form-hero {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #b3e5fc;
+    border-bottom: 2px solid #0288d1;
+}
+
+.form-hero h1 {
+    font-size: 38px;
+    color: #01579b;
+    margin-bottom: 10px;
+}
+
+.form-hero p {
+    font-size: 16px;
+    color: #0277bd;
+    margin-bottom: 0;
+}
+
+.form-container {
+    background-color: #e3f2fd;
+    max-width: 400px;
+    margin: 30px auto 50px auto;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.form-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-container input {
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #0288d1;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.form-container input:focus {
+    border-color: #0d47a1;
+    box-shadow: 0 0 8px rgba(0, 71, 161, 0.3);
+    outline: none;
+}
+
+.form-container button {
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.form-container button:hover {
+    background-color: #0d47a1;
+}
+
+.form-footer {
+    text-align: center;
+    font-size: 14px;
+    color: #0d47a1;
+    margin-top: 10px;
+}
+
+.form-footer a {
+    color: #1565c0;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.form-footer a:hover {
+    color: #0d47a1;
+}

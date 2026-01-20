@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="form-hero">
+    <h1>Вход в Лепесток 🌸</h1>
+    <p>Введите ваш email и пароль, чтобы войти в аккаунт.</p>
+</div>
+
+<div class="form-container">
+    <form method="POST">
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="password" name="password" placeholder="Пароль" required>
+        <button type="submit">Войти</button>
+        <p class="form-footer">Нет аккаунта? <a href="{{ url_for('auth.signup') }}">Зарегистрироваться</a></p>
+    </form>
+</div>
+{% endblock %}

@@ -1,0 +1,173 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1 class="shop-title">Наши букеты 🌷</h1>
+
+<div class="shop-grid">
+
+    <!-- Букет 1 -->
+    <div class="shop-card">
+        <img src="{{ url_for('static', filename='images/fresh.jpg') }}" alt="Свежие цветы" class="shop-img">
+        <h3>Свежие цветы</h3>
+        <p class="shop-desc">Цветы каждый день</p>
+        <p class="shop-price">1500 ₽</p>
+        <a href="#" class="btn">Купить</a>
+    </div>
+
+    <!-- Букет 2 -->
+    <div class="shop-card">
+        <img src="{{ url_for('static', filename='images/pion.jpg') }}" alt="Пионы" class="shop-img">
+        <h3>Пионы</h3>
+        <p class="shop-desc">Элегантность и нежность</p>
+        <p class="shop-price">1200 ₽</p>
+        <a href="#" class="btn">Купить</a>
+    </div>
+
+    <!-- Букет 3 -->
+    <div class="shop-card">
+        <img src="{{ url_for('static', filename='images/pole.jpg') }}" alt="Полевые цветы" class="shop-img">
+        <h3>Полевые цветы</h3>
+        <p class="shop-desc">Проверяем каждый букет</p>
+        <p class="shop-price">1800 ₽</p>
+        <a href="#" class="btn">Купить</a>
+    </div>
+
+    <!-- Букет 4 -->
+    <div class="shop-card">
+        <img src="{{ url_for('static', filename='images/rose.jpg') }}" alt="Розовый рассвет" class="shop-img">
+        <h3>Розовый рассвет</h3>
+        <p class="shop-desc">Красивый розовый букет</p>
+        <p class="shop-price">1600 ₽</p>
+        <a href="#" class="btn">Купить</a>
+    </div>
+
+    <!-- Букет 5 -->
+    <div class="shop-card">
+        <img src="{{ url_for('static', filename='images/tulip.jpg') }}" alt="Тюльпаны" class="shop-img">
+        <h3>Тюльпаны</h3>
+        <p class="shop-desc">Яркие тюльпаны</p>
+        <p class="shop-price">1400 ₽</p>
+        <a href="#" class="btn">Купить</a>
+    </div>
+
+</div>
+
+<!-- ===== ТЕСТЫ ===== -->
+<section class="shop-test">
+    <h2>Тест 1: Цветы и символика 🌹</h2>
+    <form id="test1">
+        <div class="test-question">
+            <p>1. Какой цветок символизирует любовь?</p>
+            <label><input type="radio" name="q1_1" value="0"> Лилия</label><br>
+            <label><input type="radio" name="q1_1" value="1"> Роза</label><br>
+            <label><input type="radio" name="q1_1" value="0"> Тюльпан</label>
+        </div>
+        <div class="test-question">
+            <p>2. Какой цветок символизирует дружбу?</p>
+            <label><input type="radio" name="q1_2" value="0"> Роза</label><br>
+            <label><input type="radio" name="q1_2" value="1"> Желтая гвоздика</label><br>
+            <label><input type="radio" name="q1_2" value="0"> Лаванда</label>
+        </div>
+        <div class="test-question">
+            <p>3. Какой цветок ассоциируется с весной?</p>
+            <label><input type="radio" name="q1_3" value="1"> Тюльпан</label><br>
+            <label><input type="radio" name="q1_3" value="0"> Роза</label><br>
+            <label><input type="radio" name="q1_3" value="0"> Хризантема</label>
+        </div>
+        <button type="button" onclick="checkTest('test1', 'result1')">Проверить результат</button>
+    </form>
+    <p id="result1" style="text-align:center; font-weight:bold;"></p>
+
+    <h2>Тест 2: Доставка и уход 🌿</h2>
+    <form id="test2">
+        <div class="test-question">
+            <p>1. Через сколько часов после срезки цветы лучше всего ставить в воду?</p>
+            <label><input type="radio" name="q2_1" value="1"> Сразу</label><br>
+            <label><input type="radio" name="q2_1" value="0"> Через день</label><br>
+            <label><input type="radio" name="q2_1" value="0"> Через неделю</label>
+        </div>
+        <div class="test-question">
+            <p>2. Какую температуру любят свежие цветы?</p>
+            <label><input type="radio" name="q2_2" value="0"> Горячую</label><br>
+            <label><input type="radio" name="q2_2" value="1"> Прохладную</label><br>
+            <label><input type="radio" name="q2_2" value="0"> Любую</label>
+        </div>
+        <div class="test-question">
+            <p>3. Какой способ доставки предпочтительнее для хрупких букетов?</p>
+            <label><input type="radio" name="q2_3" value="0"> По почте</label><br>
+            <label><input type="radio" name="q2_3" value="1"> Курьером</label><br>
+            <label><input type="radio" name="q2_3" value="0"> Пешком</label>
+        </div>
+        <button type="button" onclick="checkTest('test2', 'result2')">Проверить результат</button>
+    </form>
+    <p id="result2" style="text-align:center; font-weight:bold;"></p>
+
+    <h2>Тест 3: Цветы и праздники 🎉</h2>
+    <form id="test3">
+        <div class="test-question">
+            <p>1. Какие цветы дарят на День матери?</p>
+            <label><input type="radio" name="q3_1" value="0"> Кактус</label><br>
+            <label><input type="radio" name="q3_1" value="1"> Гвоздика</label><br>
+            <label><input type="radio" name="q3_1" value="0"> Лаванда</label>
+        </div>
+        <div class="test-question">
+            <p>2. Какие цветы популярны на свадьбах?</p>
+            <label><input type="radio" name="q3_2" value="1"> Розы</label><br>
+            <label><input type="radio" name="q3_2" value="0"> Кактусы</label><br>
+            <label><input type="radio" name="q3_2" value="0"> Подсолнухи</label>
+        </div>
+        <div class="test-question">
+            <p>3. Какие цветы дарят на день учителя?</p>
+            <label><input type="radio" name="q3_3" value="1"> Хризантемы</label><br>
+            <label><input type="radio" name="q3_3" value="0"> Лилии</label><br>
+            <label><input type="radio" name="q3_3" value="0"> Тюльпаны</label>
+        </div>
+        <button type="button" onclick="checkTest('test3', 'result3')">Проверить результат</button>
+    </form>
+    <p id="result3" style="text-align:center; font-weight:bold;"></p>
+
+    <h2>Тест 4: Общие знания о цветах 🌼</h2>
+    <form id="test4">
+        <div class="test-question">
+            <p>1. Какой цветок открывается ночью?</p>
+            <label><input type="radio" name="q4_1" value="0"> Роза</label><br>
+            <label><input type="radio" name="q4_1" value="0"> Лилия</label><br>
+            <label><input type="radio" name="q4_1" value="1"> Ночная фиалка</label>
+        </div>
+        <div class="test-question">
+            <p>2. Какой цветок ассоциируется с весной?</p>
+            <label><input type="radio" name="q4_2" value="1"> Тюльпан</label><br>
+            <label><input type="radio" name="q4_2" value="0"> Роза</label><br>
+            <label><input type="radio" name="q4_2" value="0"> Хризантема</label>
+        </div>
+        <div class="test-question">
+            <p>3. Какой цветок символизирует процветание?</p>
+            <label><input type="radio" name="q4_3" value="0"> Лилия</label><br>
+            <label><input type="radio" name="q4_3" value="1"> Орхидея</label><br>
+            <label><input type="radio" name="q4_3" value="0"> Тюльпан</label>
+        </div>
+        <button type="button" onclick="checkTest('test4', 'result4')">Проверить результат</button>
+    </form>
+    <p id="result4" style="text-align:center; font-weight:bold;"></p>
+
+</section>
+
+<script>
+function checkTest(formId, resultId) {
+    let score = 0;
+    const form = document.getElementById(formId);
+    const totalQuestions = 3;
+    for (let i = 1; i <= totalQuestions; i++) {
+        const q = form.querySelector(`input[name="${formId.slice(-1)}_${i}"]:checked`);
+        if (q) {
+            score += parseInt(q.value);
+        }
+    }
+    document.getElementById(resultId).innerText = `Вы набрали ${score} из ${totalQuestions} баллов!`;
+}
+</script>
+
+{% endblock %}
+
+

@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<!-- ===== ШАПКА / HERO ===== -->
+<header class="hero">
+    <h1>Лепесток 🌸</h1>
+    <p class="hero-subtitle">
+        Онлайн-магазин свежих цветов<br>
+        для особых моментов вашей жизни
+    </p>
+
+    <img class="hero-img"
+         src="{{ url_for('static', filename='images/main_flower.jpg') }}"
+         alt="Букет цветов">
+
+    <a href="{{ url_for('main.shop') }}" class="btn">
+        Перейти в каталог
+    </a>
+</header>
+
+<!-- ===== ПРЕИМУЩЕСТВА ===== -->
+<section class="advantages">
+    <h2>Почему выбирают нас</h2>
+
+    <div class="adv-grid">
+        <div class="adv-card">
+            <img src="{{ url_for('static', filename='images/fresh.jpg') }}" alt="Свежие цветы">
+            <h3>🌷 Свежие цветы</h3>
+            <p>Каждый день поставки от лучших поставщиков</p>
+        </div>
+
+        <div class="adv-card">
+            <img src="{{ url_for('static', filename='images/delivery.jpg') }}" alt="Доставка">
+            <h3>🚚 Быстрая доставка</h3>
+            <p>В день заказа прямо к вашему порогу</p>
+        </div>
+
+        <div class="adv-card">
+            <img src="{{ url_for('static', filename='images/quality.jpg') }}" alt="Качество">
+            <h3>💐 Гарантия качества</h3>
+            <p>Флористы проверяют каждый букет</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== ФИНАЛЬНЫЙ ПРИЗЫВ ===== -->
+<section class="call-to-action">
+    <h2>Сделайте чей-то день особенным 💙</h2>
+    <p>Выберите идеальный букет прямо сейчас — остальное мы сделаем сами</p>
+    <a class="btn" href="{{ url_for('main.shop') }}">Выбрать букет</a>
+</section>
+
+<!-- ===== ФУТЕР ===== -->
+<footer>
+    <p>© 2026 Лепесток. Все права защищены.</p>
+    <p>Контакты: info@lepestok.com | +7 999 123-45-67</p>
+</footer>
+
+{% endblock %}

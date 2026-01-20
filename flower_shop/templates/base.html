@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Сайт цветов</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<nav>
+    <a href="{{ url_for('main.home') }}">Главная</a> |
+    <a href="{{ url_for('main.about') }}">О нас</a> |
+    <a href="{{ url_for('main.shop') }}">Магазин</a> |
+    <a href="{{ url_for('main.contact') }}">Контакты</a> |
+    <a href="{{ url_for('auth.login') }}">Вход</a> |
+    <a href="{{ url_for('auth.signup') }}">Регистрация</a>
+</nav>
+<hr>
+{% with messages = get_flashed_messages(with_categories=true) %}
+  {% if messages %}
+    {% for category, message in messages %}
+      <p class="{{ category }}">{{ message }}</p>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+<div>
+{% block content %}{% endblock %}
+</div>
+</body>
+</html>
